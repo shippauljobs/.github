@@ -38,7 +38,7 @@ Published tools all follow **one shared format**, so they look and link the same
 
 | Tool | What it does | Repo |
 |---|---|---|
-| **Asset Inventory** | Read-only inventory of *your own* computer and the devices it already knows on the network. Runs locally — nothing is uploaded. | _coming soon_ |
+| **Asset Inventory** | Read-only inventory of *your own* computer and the devices it already knows on the network. Runs locally — nothing is uploaded. | [`asset-inventory`](https://github.com/shippauljobs/asset-inventory) |
 
 > New tools are published on the blog's [Maritime Tools](https://www.shippauljobs.com/p/maritime-tools.html) page as they are released.
 
