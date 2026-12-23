@@ -39,7 +39,7 @@ Published tools all follow **one shared format**, so they look and link the same
 | Tool | What it does | Repo |
 |---|---|---|
 | **Ship Asset Scanner** | Read-only scan of *your own* computer and the devices it already knows on the network. Runs locally — nothing is uploaded. | [`ship-asset-scanner`](https://github.com/shippauljobs/ship-asset-scanner) |
-| **Ship SBOM Scan** | Upload an SBOM / software list → a known-vulnerability check (OSV), in the browser or on the CLI. The *analyse* step after Ship Asset Scanner. | [`ship-sbom-scan`](https://github.com/shippauljobs/ship-sbom-scan) |
+| **Ship Vulnerability Analyzer** | Diagnose known vulnerabilities in your ship / OT software. Drop a Ship Asset Scanner report, an SBOM or a software list → checked against the public OSV database, in the browser or on the CLI. The *analyse* step after Ship Asset Scanner. | [`ship-vulnerability-analyzer`](https://github.com/shippauljobs/ship-vulnerability-analyzer) |
 
 > New tools are published on the blog's [Maritime Tools](https://www.shippauljobs.com/p/maritime-tools.html) page as they are released.
 
